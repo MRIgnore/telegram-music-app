@@ -1,0 +1,23 @@
+body {
+  background: #111;
+  color: #fff;
+  font-family: sans-serif;
+  padding: 20px;
+}
+
+h2 {
+  text-align: center;
+}
+
+#playlist li {
+  padding: 10px;
+  margin-bottom: 8px;
+  background: #222;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+#playlist li:hover {
+  background: #333;
+}
+
